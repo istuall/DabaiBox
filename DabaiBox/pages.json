@@ -1,0 +1,115 @@
+{
+	"pages": [
+		{
+			"path": "pages/recommend/recommend",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": "大白箱"
+			}
+		},
+		{
+			"path": "pages/subscribe/subscribe",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": "大白箱"
+			}
+		},
+		{
+			"path": "pages/hot/hot",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/newblog/newblog",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/game/game",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"app-plus": {
+					"titleNView": false
+				},
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/recommend/recommend",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/subscribe/subscribe",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"blurEffect": "light",
+		"color": "#7f8387",
+		"selectedColor": "#1e2328",
+		"backgroundColor": "#fff",
+		"list": [
+			{
+				"text": "首页",
+				"pagePath": "pages/index/index"
+				// "iconPath": "/static/icon/home.png",
+				// "selectedIconPath": "/static/icon/homeS.png"
+			},
+			{
+				"text": "热点",
+				"pagePath": "pages/hot/hot"
+				// "iconPath": "/static/icon/home.png",
+				// "selectedIconPath": "/static/icon/homeS.png"
+			},
+			{
+				"text": "➕",
+				"pagePath": "pages/newblog/newblog"
+				// "iconPath": "/static/icon/home.png",
+				// "selectedIconPath": "/static/icon/homeS.png"
+			},
+			{
+				"text": "游戏库",
+				"pagePath": "pages/game/game"
+				// "iconPath": "/static/icon/home.png",
+				// "selectedIconPath": "/static/icon/homeS.png"
+			},
+			{
+				"text": "我",
+				"pagePath": "pages/mine/mine"
+				// "iconPath": "/static/icon/home.png",
+				// "selectedIconPath": "/static/icon/homeS.png"
+			}
+		]
+	}
+}
